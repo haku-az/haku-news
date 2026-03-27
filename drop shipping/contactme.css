@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: "Poppins","serif";
+}
+body{
+    background-color: #222831;
+}
+img{
+   width: 260px;
+   height: auto;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem auto;
+    max-width: 1200px;
+    padding: 0 0.5rem;
+}
+.navigation ul{
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+.navigation a {
+    text-decoration: none;
+    color: #eeeeee;
+}
+.navigation a:hover {
+    color: #00adb5;
+}
+hr {
+    opacity: 50%;
+}
+.contactcontainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    gap: 2rem;
+    margin: 2rem auto;
+    max-width: 1200px;
+}
+.contacttitele{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    margin-bottom: 10px;
+    font-size: 2rem;
+}
+.contact{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 5rem;
+    gap: 20rem;
+}
+.contactname{
+    color: #eeeeee;
+}
+.contacttitele{
+    color: #00adb5;
+
+}
+.emailandinstegram{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+.a{
+    display: flex;
+    width: 7rem;
+    height: auto;
+}
+.b{
+    display: flex;
+    width: 5rem;
+    height: auto;
+}
+.a1{
+    display: flex;
+    font-size: 30px;
+    color: #eeeeee;
+}
+.b2{
+    display: flex;
+    font-size: 30px;
+    color: #eeeeee;
+}
+.a5{
+    color: #eeeeee;
+    padding: 2rem;
+    text-align: center;}
